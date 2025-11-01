@@ -5,7 +5,7 @@ This is the home page.
 
 ***
 ## Glossary:
-### Installation
-### Modules/Tools
+* Installation
+* Modules/Tools
 
 ***
