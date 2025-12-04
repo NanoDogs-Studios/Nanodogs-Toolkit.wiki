@@ -19,6 +19,15 @@ https://github.com/NanoDogs-Studios/Nanodogs-Toolkit.git
 6. Paste the link from step 3 into the field.
 <img width="523" height="131" alt="image" src="https://github.com/user-attachments/assets/5ad44c81-f421-4152-8e7e-432fad4bb957" />
 
-7. Enjoy!!!
+7. Now copy this:
+```
+https://github.com/dgreenheck/OpenFracture.git
+```
+(Use `Copy` button above to ensure you don't make any mistakes)
+
+8. Go to Package Manager, Install from Git URL and paste the link from step 7 into the field.
+<img width="382" height="112" alt="image" src="https://github.com/user-attachments/assets/3e1efbc8-bc2a-4391-b4a9-63940145d67f" />
+
+9. Enjoy!!!
 
 
